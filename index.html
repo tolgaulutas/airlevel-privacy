@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirLevel – Privacy Policy</title>
+  <style>
+    :root {
+      --bg:       #0d1a0d;
+      --surface:  #152015;
+      --border:   rgba(255,255,255,0.08);
+      --green:    #78d96e;
+      --green-dim:#3a7a35;
+      --text:     #e8f0e8;
+      --muted:    rgba(232,240,232,0.50);
+      --orange:   #f5a623;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    /* ── Header ── */
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 0 40px;
+      text-align: center;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .logo-icon {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--green-dim), var(--green));
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+    }
+
+    .logo-name {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--text);
+    }
+
+    header h1 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--green);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ── Language toggle ── */
+    .lang-bar {
+      max-width: 720px;
+      margin: 0 auto 36px;
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0;
+    }
+
+    .lang-btn {
+      background: none;
+      border: none;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      cursor: pointer;
+      color: var(--muted);
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: color .2s, border-color .2s;
+    }
+
+    .lang-btn.active {
+      color: var(--green);
+      border-bottom-color: var(--green);
+    }
+
+    /* ── Content ── */
+    .content { max-width: 720px; margin: 0 auto; display: none; }
+    .content.active { display: block; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 16px;
+    }
+
+    section p { color: var(--text); margin-bottom: 12px; }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul li {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    ul li:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .icon {
+      font-size: 20px;
+      width: 28px;
+      flex-shrink: 0;
+      padding-top: 1px;
+    }
+
+    .item-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 3px;
+      color: var(--text);
+    }
+
+    .item-text span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .badge-green {
+      background: rgba(120,217,110,0.12);
+      color: var(--green);
+      border: 1px solid rgba(120,217,110,0.25);
+    }
+
+    .badge-orange {
+      background: rgba(245,166,35,0.12);
+      color: var(--orange);
+      border: 1px solid rgba(245,166,35,0.25);
+    }
+
+    .highlight-box {
+      background: rgba(120,217,110,0.07);
+      border: 1px solid rgba(120,217,110,0.20);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--green);
+      margin-top: 14px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      max-width: 720px;
+      margin: 40px auto 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 2;
+    }
+
+    footer a { color: var(--green); text-decoration: none; }
+
+    @media (max-width: 480px) {
+      section { padding: 20px 18px; }
+      .logo-name { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-name">AIRLEVEL</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>Last updated: April 10, 2026 &nbsp;·&nbsp; Effective immediately</p>
+</header>
+
+<!-- Language toggle -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('en')">ENGLISH</button>
+  <button class="lang-btn" onclick="setLang('tr')">TÜRKÇE</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ ENGLISH ═══ -->
+<div id="en" class="content active">
+
+  <section>
+    <h2>Overview</h2>
+    <p>
+      AirLevel is a barometric altitude and oxygen-level monitor for iOS.
+      We are committed to protecting your privacy. This policy explains
+      exactly what data the app uses, where it stays, and what we never do.
+    </p>
+    <div class="highlight-box">
+      ✦ AirLevel does <strong>not</strong> collect, transmit, or store any
+      personal data on external servers. Everything stays on your device.
+    </div>
+  </section>
+
+  <section>
+    <h2>Data We Use</h2>
+    <ul>
+
+      <li>
+        <div class="icon">📍</div>
+        <div class="item-text">
+          <strong>Location <span class="badge badge-green">ON-DEVICE</span></strong>
+          <span>
+            Used solely to display your current city or district name on the
+            dashboard (reverse geocoding via Apple's CoreLocation). Your
+            coordinates are never stored or transmitted. Location is processed
+            locally by the OS and is not sent to our servers.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🌡️</div>
+        <div class="item-text">
+          <strong>Barometric Sensor <span class="badge badge-green">ON-DEVICE</span></strong>
+          <span>
+            The device's built-in pressure sensor (CMAltimeter) is read in
+            real time to calculate altitude. This data is used only for
+            in-app display and local history logging. It is never sent anywhere.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🏥</div>
+        <div class="item-text">
+          <strong>Health Profile <span class="badge badge-green">ON-DEVICE</span></strong>
+          <span>
+            Age and any pre-existing conditions you enter (e.g. COPD, Asthma)
+            are stored exclusively in your device's local storage (UserDefaults).
+            This information is used only to personalise altitude alerts.
+            It is never shared with us or any third party.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🔔</div>
+        <div class="item-text">
+          <strong>Notifications <span class="badge badge-green">LOCAL ONLY</span></strong>
+          <span>
+            All alerts are generated locally on your device based on sensor
+            readings. There is no push-notification server. No data leaves
+            your device to trigger a notification.
+          </span>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section>
+    <h2>What We Never Do</h2>
+    <ul>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>No data collection on our servers</strong>
+          <span>We operate no backend servers that receive user data.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>No third-party analytics or advertising SDKs</strong>
+          <span>The app contains no tracking, analytics, or ad libraries.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>No account or sign-in required</strong>
+          <span>AirLevel works entirely offline with no account creation.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>No selling or sharing of data</strong>
+          <span>Your data is yours. We have no data to share or sell.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Data Retention &amp; Deletion</h2>
+    <p>
+      Altitude history is stored locally and automatically trimmed to the
+      last 7 days. Your health profile and preferences are stored in
+      UserDefaults on your device.
+    </p>
+    <p>
+      <strong>To delete all data:</strong> simply uninstall AirLevel.
+      Removing the app permanently deletes all locally stored information.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      AirLevel is not directed at children under the age of 13. We do not
+      knowingly collect any information from children.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>
+      If we make material changes to this policy, we will update the
+      "Last updated" date at the top of this page. Continued use of the app
+      after any changes constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact:
+    </p>
+    <p>
+      <strong>Tolga Ulutaş</strong><br>
+      <a href="mailto:tolgaulutas@icloud.com">tolgaulutas@icloud.com</a>
+    </p>
+  </section>
+
+</div>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+
+<!-- ════════════════════════════════════════════════════════ TÜRKÇE ═══ -->
+<div id="tr" class="content">
+
+  <section>
+    <h2>Genel Bakış</h2>
+    <p>
+      AirLevel, iOS için bir barometrik rakım ve oksijen seviyesi izleme
+      uygulamasıdır. Gizliliğinizi korumayı taahhüt ediyoruz. Bu politika,
+      uygulamanın hangi verileri kullandığını, bu verilerin nerede kaldığını
+      ve asla yapmadığımız şeyleri açıklar.
+    </p>
+    <div class="highlight-box">
+      ✦ AirLevel, harici sunucularda hiçbir kişisel veri toplamaz,
+      iletmez veya depolamaz. Her şey cihazınızda kalır.
+    </div>
+  </section>
+
+  <section>
+    <h2>Kullandığımız Veriler</h2>
+    <ul>
+
+      <li>
+        <div class="icon">📍</div>
+        <div class="item-text">
+          <strong>Konum <span class="badge badge-green">CİHAZDA KALIR</span></strong>
+          <span>
+            Yalnızca gösterge panelinde bulunduğunuz şehir veya ilçe adını
+            görüntülemek için kullanılır (Apple CoreLocation ile ters coğrafi
+            kodlama). Koordinatlarınız hiçbir zaman depolanmaz veya iletilmez.
+            Konum verileri işletim sistemi tarafından yerel olarak işlenir,
+            sunucularımıza gönderilmez.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🌡️</div>
+        <div class="item-text">
+          <strong>Barometrik Sensör <span class="badge badge-green">CİHAZDA KALIR</span></strong>
+          <span>
+            Rakımı hesaplamak için cihazın yerleşik basınç sensörü (CMAltimeter)
+            gerçek zamanlı olarak okunur. Bu veri yalnızca uygulama içi görüntüleme
+            ve yerel geçmiş kaydı için kullanılır, hiçbir yere gönderilmez.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🏥</div>
+        <div class="item-text">
+          <strong>Sağlık Profili <span class="badge badge-green">CİHAZDA KALIR</span></strong>
+          <span>
+            Girdiğiniz yaş ve mevcut sağlık durumları (ör. KOAH, Astım)
+            yalnızca cihazınızın yerel depolama alanında (UserDefaults) saklanır.
+            Bu bilgiler yalnızca rakım uyarılarını kişiselleştirmek için kullanılır.
+            Bizimle veya herhangi bir üçüncü tarafla asla paylaşılmaz.
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="icon">🔔</div>
+        <div class="item-text">
+          <strong>Bildirimler <span class="badge badge-green">YALNIZCA YEREL</span></strong>
+          <span>
+            Tüm uyarılar, sensör okumalarına göre cihazınızda yerel olarak
+            oluşturulur. Anlık bildirim sunucusu bulunmamaktadır. Bir bildirimi
+            tetiklemek için cihazınızdan hiçbir veri çıkmaz.
+          </span>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section>
+    <h2>Asla Yapmadıklarımız</h2>
+    <ul>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>Sunucularımızda veri toplamıyoruz</strong>
+          <span>Kullanıcı verisi alan hiçbir arka uç sunucumuz bulunmamaktadır.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>Üçüncü taraf analitik veya reklam SDK'sı kullanmıyoruz</strong>
+          <span>Uygulama hiçbir izleme, analitik veya reklam kütüphanesi içermez.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>Hesap veya giriş gerektirmiyoruz</strong>
+          <span>AirLevel, hesap oluşturulmadan tamamen çevrimdışı çalışır.</span>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🚫</div>
+        <div class="item-text">
+          <strong>Veri satmıyoruz veya paylaşmıyoruz</strong>
+          <span>Verileriniz sizindir. Paylaşacak veya satacak verimiz bulunmamaktadır.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Veri Saklama ve Silme</h2>
+    <p>
+      Rakım geçmişi yerel olarak depolanır ve otomatik olarak son 7 güne
+      kısaltılır. Sağlık profiliniz ve tercihleriniz cihazınızdaki
+      UserDefaults'ta saklanır.
+    </p>
+    <p>
+      <strong>Tüm verileri silmek için:</strong> AirLevel'i kaldırmanız
+      yeterlidir. Uygulamanın kaldırılması, yerel olarak depolanan tüm
+      bilgileri kalıcı olarak siler.
+    </p>
+  </section>
+
+  <section>
+    <h2>Çocukların Gizliliği</h2>
+    <p>
+      AirLevel, 13 yaşın altındaki çocuklara yönelik değildir.
+      Çocuklardan bilerek herhangi bir bilgi toplamıyoruz.
+    </p>
+  </section>
+
+  <section>
+    <h2>Politika Değişiklikleri</h2>
+    <p>
+      Bu politikada önemli değişiklikler yaparsak, sayfanın üst kısmındaki
+      "Son güncelleme" tarihini güncelleriz. Değişikliklerin ardından
+      uygulamayı kullanmaya devam etmeniz güncellenmiş politikayı kabul
+      ettiğiniz anlamına gelir.
+    </p>
+  </section>
+
+  <section>
+    <h2>İletişim</h2>
+    <p>
+      Bu Gizlilik Politikası hakkında sorularınız için lütfen iletişime geçin:
+    </p>
+    <p>
+      <strong>Tolga Ulutaş</strong><br>
+      <a href="mailto:tolgaulutas@icloud.com">tolgaulutas@icloud.com</a>
+    </p>
+  </section>
+
+</div>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<footer>
+  <p>© 2026 Tolga Ulutaş · AirLevel</p>
+  <p>
+    <a href="mailto:tolgaulutas@icloud.com">tolgaulutas@icloud.com</a>
+  </p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
